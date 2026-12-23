@@ -103,16 +103,6 @@ const kannan = {
 
 ---
 
-## 🐍 Contribution Animation
-
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/mkannanradhakrishnan/mkannanradhakrishnan/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
----
-
 ## 🌐 Connect With Me
 
 <div align="center">
