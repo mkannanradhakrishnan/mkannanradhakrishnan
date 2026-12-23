@@ -1,14 +1,20 @@
 <div align="center">
 
-# 👋 Hey, I'm Kannan Radhakrishnan!
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:4B0082,100:00D4FF&height=220&section=header&text=KANNAN%20RADHAKRISHNAN&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
-### 🚀 Full Stack Developer | AI Enthusiast | CSE Student
+<h3>FULL STACK DEVELOPER | AI ENTHUSIAST | CSE STUDENT</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Building+Modern+Web+Applications;Exploring+AI+Powered+Development;Turning+Ideas+Into+Reality!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Building+Real+World+Applications;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Reality"/>
 
-<br/>
+<br>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,supabase,git,github,vscode,figma" />
+<a href="https://github.com/mkannanradhakrishnan">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://zyrolix.vercel.app/">
+<img src="https://img.shields.io/badge/My%20Brand-Zyrolix-6C63FF?style=for-the-badge"/>
+</a>
 
 </div>
 
@@ -18,61 +24,16 @@
 
 ```javascript
 const kannan = {
-    education: "BE Computer Science Engineering",
+    education: "Computer Science Engineering",
     role: "Aspiring Full Stack Developer",
-    interests: ["Web Development", "Artificial Intelligence", "Software Development"],
-    currentlyLearning: ["MERN Stack", "AI-Based Development"],
-    skills: ["HTML", "CSS", "JavaScript", "React"],
+    interests: [
+        "Web Development",
+        "Artificial Intelligence",
+        "Software Development"
+    ],
+    currentlyLearning: [
+        "MERN Stack",
+        "AI-Based Development"
+    ],
     goal: "Build innovative real-world applications"
 };
-```
-
-- 🔭 Working on real-world web applications.
-- 🌱 Learning Full Stack Development.
-- 🤖 Exploring AI-powered development tools.
-- 💡 Interested in building useful software solutions.
-- 🎯 Always learning and improving my coding skills.
-
----
-
-## ⚡ My Tech Stack
-
-<div align="center">
-
-| Category | Technologies |
-|---|---|
-| Frontend | HTML, CSS, JavaScript, React |
-| Backend | Node.js, Express.js |
-| Database | Supabase, MongoDB, MySQL |
-| Tools | Git, GitHub, VS Code, Figma |
-| Deployment | Vercel |
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-### 🛍️ Sri Krishna Textiles
-E-commerce website with responsive frontend design.
-
-🔗 [View Live Project](https://sri-krishna-textiles-psk-mu.vercel.app/)
-
-### 🏢 Employee Attendance & Payroll Management
-A company management application featuring:
-- Employee attendance tracking.
-- Daily wage and overtime calculations.
-- Shift management.
-- Late-entry monitoring.
-- SMS absence notifications.
-
-### 🧠 AI-Based Development
-Exploring AI tools and building intelligent applications.
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mkannanradhakrishnan&show_icons=true&theme=tokyonight&hide
