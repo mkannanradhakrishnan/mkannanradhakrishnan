@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://kannanradhakrishnanm-portfolio.vercel.app">
+<a href="https://mkannanradhakrishnan-portfolio.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=vercel&logoColor=black"/>
 </a>
 
@@ -121,7 +121,7 @@ const kannan = {
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://kannanradhakrishnanm-portfolio">
+<a href="https://mkannanradhakrishnan-portfolio.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=vercel"/>
 </a>
 
