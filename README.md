@@ -121,11 +121,11 @@ const kannan = {
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://zyrolix.vercel.app/">
+<a href="https://kannanradhakrishnanm-portfolio">
 <img src="https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=vercel"/>
 </a>
 
-<a href="mailto:zyrolix26@gmail.com">
+<a href="mailto:mradhakrishnan360@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
